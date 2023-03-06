@@ -1,0 +1,1 @@
+Welcome to the Clear-Area-Script wiki!
